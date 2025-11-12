@@ -1,0 +1,11 @@
+# Full migration
+mvn spring-boot:run
+
+# Incremental migration (only new records)
+mvn spring-boot:run -Dspring-boot.run.arguments=incremental
+
+# Full migration with clear
+mvn spring-boot:run -Dspring-boot.run.arguments=full
+
+# Clear destination table
+mvn spring-boot:run -Dspring-boot.run.arguments=clear
